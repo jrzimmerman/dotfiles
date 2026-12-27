@@ -1,0 +1,6 @@
+#!/bin/sh
+# macOS settings for a new or reset Mac: run with `sh .macos`.
+
+# Never sleep on the charger when idle; battery sleep is left as the Mac has it.
+# Undo: sudo pmset -c sleep 1
+sudo pmset -c sleep 0

@@ -1,0 +1,9 @@
+#!/bin/bash
+set -euo pipefail
+
+# AXI discovers this launcher on PATH, preserving MCP privacy opt-outs.
+export CHROME_DEVTOOLS_MCP_NO_USAGE_STATISTICS=1
+export CHROME_DEVTOOLS_MCP_NO_UPDATE_CHECKS=1
+
+exec npx -y chrome-devtools-mcp@latest \
+    --no-usage-statistics --no-performance-crux "$@"

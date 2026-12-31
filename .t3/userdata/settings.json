@@ -1,0 +1,29 @@
+{
+  "mcpServers": {
+    "chrome-devtools": {
+      "enabled": true,
+      "transport": {
+        "type": "stdio",
+        "command": "npx",
+        "args": [
+          "-y",
+          "chrome-devtools-mcp@latest",
+          "--no-usage-statistics",
+          "--no-performance-crux"
+        ],
+        "env": [
+          {
+            "name": "CHROME_DEVTOOLS_MCP_NO_USAGE_STATISTICS",
+            "value": "1",
+            "sensitive": false
+          },
+          {
+            "name": "CHROME_DEVTOOLS_MCP_NO_UPDATE_CHECKS",
+            "value": "1",
+            "sensitive": false
+          }
+        ]
+      }
+    }
+  }
+}

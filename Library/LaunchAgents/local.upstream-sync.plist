@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>local.upstream-sync</string>
+	<key>ProcessType</key>
+	<string>Background</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/bin/bash</string>
+		<string>/Users/justin/Library/Application Support/infinitary/kept/2153ed7d-s1/sync-upstream-main.sh</string>
+	</array>
+	<key>StandardErrorPath</key>
+	<string>/Users/justin/Library/Application Support/infinitary/kept/2153ed7d-s1/sync.log</string>
+	<key>StandardOutPath</key>
+	<string>/Users/justin/Library/Application Support/infinitary/kept/2153ed7d-s1/sync.log</string>
+	<key>StartCalendarInterval</key>
+	<dict>
+		<key>Hour</key>
+		<integer>7</integer>
+		<key>Minute</key>
+		<integer>0</integer>
+	</dict>
+	<key>WorkingDirectory</key>
+	<string>/Users/justin/Library/Application Support/infinitary/kept/2153ed7d-s1</string>
+	<key>EnvironmentVariables</key>
+	<dict>
+		<key>SYNC_LIST</key>
+		<string>/Users/justin/github/firstmate|https://github.com/kunchenguid/firstmate.git|projects data
+/Users/justin/github/infinitary-apps|https://github.com/infinitary-labs/infinitary-apps.git|
+/Users/justin/github/muse-gadget-sdk|https://github.com/meta/muse-gadget-sdk.git|</string>
+	</dict>
+</dict>
+</plist>
